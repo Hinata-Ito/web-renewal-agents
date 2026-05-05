@@ -1,0 +1,90 @@
+  <!-- ============================================================
+       HEADER — fixed overlay, transparent-to-solid on scroll
+       ============================================================ -->
+  <header id="site-header"
+          class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent"
+          role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="index.html"
+         class="flex items-center gap-3 flex-shrink-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 rounded"
+         aria-label="株式会社ヒラノ印刷 トップページへ">
+        <div class="flex flex-col leading-none">
+          <span class="text-base md:text-lg font-bold tracking-wide text-ink" id="logo-jp">株式会社ヒラノ印刷</span>
+          <span class="font-['Playfair_Display'] text-xs tracking-widest text-primary uppercase mt-0.5">HIRANO INSATSU</span>
+          <span class="font-['Playfair_Display'] text-[10px] tracking-widest text-ink-muted uppercase">Est. 1934</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8" aria-label="グローバルナビゲーション">
+        <a href="product.html"
+           class="text-sm font-medium text-ink-muted hover:text-ink transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full py-1">
+          商品一覧
+        </a>
+        <a href="#strengths"
+           class="text-sm font-medium text-ink-muted hover:text-ink transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full py-1">
+          ヒラノ印刷の強み
+        </a>
+        <a href="company.html"
+           class="text-sm font-medium text-ink-muted hover:text-ink transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full py-1">
+          会社概要
+        </a>
+        <a href="web_up.php"
+           class="text-sm font-medium text-ink-muted hover:text-ink transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full py-1">
+          データ入稿
+        </a>
+        <a href="inquily.php"
+           class="text-sm font-medium text-ink-muted hover:text-ink transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full py-1">
+          お問い合わせ
+        </a>
+        <a href="estimate.php"
+           class="hidden md:inline-flex items-center px-5 py-2.5 bg-primary text-white text-sm font-semibold tracking-wide rounded hover:bg-primary-dark transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 min-h-[44px]">
+          無料お見積もり
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button id="hamburger-btn"
+              class="md:hidden flex flex-col gap-1.5 p-2 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 rounded"
+              aria-label="メニューを開く"
+              aria-expanded="false"
+              aria-controls="mobile-menu">
+        <span class="w-6 h-px bg-ink block transition-all duration-300" aria-hidden="true"></span>
+        <span class="w-6 h-px bg-ink block transition-all duration-300" aria-hidden="true"></span>
+        <span class="w-6 h-px bg-ink block transition-all duration-300" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+         class="hidden absolute top-full left-0 right-0 bg-white/98 backdrop-blur-sm border-b border-border shadow-sm px-4 py-6 flex-col gap-4 md:hidden"
+         role="navigation"
+         aria-label="モバイルナビゲーション">
+      <a href="product.html"
+         class="block text-base font-medium text-ink py-3 border-b border-bg-alt last:border-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-inset">
+        商品一覧
+      </a>
+      <a href="#strengths"
+         class="block text-base font-medium text-ink py-3 border-b border-bg-alt last:border-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-inset">
+        ヒラノ印刷の強み
+      </a>
+      <a href="company.html"
+         class="block text-base font-medium text-ink py-3 border-b border-bg-alt last:border-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-inset">
+        会社概要
+      </a>
+      <a href="web_up.php"
+         class="block text-base font-medium text-ink py-3 border-b border-bg-alt last:border-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-inset">
+        データ入稿
+      </a>
+      <a href="inquily.php"
+         class="block text-base font-medium text-ink py-3 border-b border-bg-alt last:border-0 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-inset">
+        お問い合わせ
+      </a>
+      <a href="estimate.php"
+         class="mt-2 w-full text-center px-5 py-3 bg-primary text-white font-semibold rounded hover:bg-primary-dark transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 min-h-[48px] inline-flex items-center justify-center">
+        無料お見積もり
+      </a>
+    </div>
+  </header>
