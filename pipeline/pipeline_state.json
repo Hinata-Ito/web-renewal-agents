@@ -1,0 +1,13 @@
+{
+  "completed_stages": [
+    "01_analysis",
+    "01b_ia",
+    "02b_inspiration",
+    "03_design",
+    "05_build"
+  ],
+  "current_stage": "06_review",
+  "url": "https://hiranoinsatsu.co.jp/",
+  "has_brief": true,
+  "created_at": "2026-05-05T07:57:05.477186"
+}

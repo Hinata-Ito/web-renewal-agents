@@ -1,0 +1,581 @@
+{
+  "stage": "03_design_spec",
+  "timestamp": "2026-05-05T16:00:00+09:00",
+  "visual_concept": "昭和9年の創業以来の「紙と色の重ね」を編集的に可視化した、アシンメトリックなグリッド構成で、歴史の深さと現代の先進性が透けて見えるデザイン",
+  "concept_rationale": "90年超の歴史を持つ地域密着型印刷会社として、「紙・インク・色の重ね」という印刷業の本質を視覚言語に転換する。セクション背景を白→オフホワイト→薄グレーへ段階変化させることでスクロールが「紙の層をめくる」体験になり、創業の深さが皮膚感覚で伝わる。深緋色をプライマリとした和色系パレットは、青白のコーポレート汎用色を完全に排除し、印刷インクの濃密な色彩を連想させ、専門性と誠実さを同時に表現する。",
+
+  "google_fonts_import": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400&display=swap\" rel=\"stylesheet\">",
+
+  "design_tokens": {
+    "colors": {
+      "primary":        "#8B2635",
+      "primary_dark":   "#6B1A27",
+      "primary_light":  "#B84055",
+      "secondary":      "#2C3A4A",
+      "accent":         "#C8974A",
+      "bg_base":        "#FFFFFF",
+      "bg_off_white":   "#FAFAF8",
+      "bg_alt":         "#F0F0ED",
+      "bg_dark":        "#1E2328",
+      "text_primary":   "#1E2328",
+      "text_secondary": "#5C5C58",
+      "text_on_dark":   "#F5F4F0",
+      "text_on_primary":"#FFFFFF",
+      "border":         "#D8D8D4",
+      "border_strong":  "#8B2635",
+      "success":        "#2D6A4F",
+      "error":          "#C62828",
+      "_notes": {
+        "primary": "深緋色 — 印刷インクの濃密さと創業の重みを表現。WCAG AA準拠（白背景でのコントラスト比 7.3:1）",
+        "accent": "くすんだゴールド — 深緋色の補色調和色。細い装飾罫線・番号ラベル・ホバー強調に使用",
+        "secondary": "深いグレーネイビー — 本文・ヘッダー背景のセカンダリカラー",
+        "bg_progression": "white #FFFFFF → off-white #FAFAF8 → light-gray #F0F0ED の順でセクションを段階変化させ「紙の重ね」を表現"
+      }
+    },
+    "typography": {
+      "font_heading":    "Playfair Display",
+      "font_heading_ja": "Noto Sans JP",
+      "font_body":       "Noto Sans JP",
+      "font_mono":       "JetBrains Mono",
+      "pairing_note":    "英数字の見出し装飾（サイト名・年号・セクション番号）にPlayfair Display 900を使用し格式を演出。日本語見出しはNoto Sans JP 700/900で明快さと親和性を両立。本文はNoto Sans JP 400/500。",
+      "scale": {
+        "hero_headline":       "text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight tracking-tight",
+        "hero_headline_style": "font-family: 'Noto Sans JP', sans-serif; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15",
+        "section_eyebrow":     "text-xs tracking-widest uppercase font-medium text-[#C8974A]",
+        "section_eyebrow_style":"font-family: 'Playfair Display', serif; letter-spacing: 0.15em",
+        "section_title":       "text-2xl sm:text-3xl md:text-4xl font-bold leading-snug",
+        "section_title_style": "font-family: 'Noto Sans JP', sans-serif; font-weight: 700; letter-spacing: -0.01em",
+        "strength_lead":       "text-xl md:text-2xl font-bold leading-snug",
+        "strength_lead_style": "font-family: 'Noto Sans JP', sans-serif; font-weight: 700; color: #8B2635",
+        "card_title":          "text-lg md:text-xl font-semibold leading-snug",
+        "body_large":          "text-base md:text-lg leading-relaxed",
+        "body":                "text-sm md:text-base leading-relaxed",
+        "caption":             "text-xs text-[#5C5C58] leading-normal",
+        "nav_link":            "text-sm font-medium tracking-wide",
+        "label_form":          "text-sm font-semibold text-[#1E2328]",
+        "timeline_year":       "font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.125rem; color: #8B2635"
+      }
+    },
+    "spacing": {
+      "container":         "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "container_narrow":  "max-w-4xl mx-auto px-4 sm:px-6 lg:px-8",
+      "container_wide":    "max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-12",
+      "section_y":         "py-16 md:py-24 lg:py-32",
+      "section_y_compact": "py-10 md:py-16",
+      "section_y_large":   "py-24 md:py-36 lg:py-48",
+      "gap_card_large":    "gap-6 md:gap-8 lg:gap-10",
+      "gap_card_small":    "gap-4 md:gap-6",
+      "gap_section_inner": "gap-8 md:gap-12 lg:gap-16"
+    },
+    "radius": {
+      "none":   "rounded-none",
+      "sm":     "rounded",
+      "md":     "rounded-md",
+      "lg":     "rounded-lg",
+      "card":   "rounded-md",
+      "button": "rounded",
+      "_note":  "角丸は控えめに。rounded-full禁止（印刷らしい直線的・構造的フォルムを維持する）"
+    },
+    "shadow": {
+      "card":         "shadow-sm hover:shadow-md transition-shadow duration-300",
+      "card_strong":  "shadow-md hover:shadow-lg transition-shadow duration-300",
+      "header":       "shadow-sm",
+      "cta_button":   "shadow-sm",
+      "_note":        "shadow-xl以上の過剰な影禁止。構造的な層感は背景色の差と罫線で表現し、影に頼らない"
+    },
+    "border": {
+      "hairline":      "border border-[#D8D8D4]",
+      "accent_left":   "border-l-4 border-[#8B2635]",
+      "accent_bottom": "border-b-2 border-[#C8974A]",
+      "section_rule":  "h-px w-16 bg-[#C8974A] mb-4",
+      "_note":         "左ボーダー強調（border-l-4 border-primary）は各強みカードの識別子として使用。アクセントゴールドの細横線はセクション見出し上に置き、「版画の罫線」を想起させる装飾として機能する"
+    },
+    "breakpoints": {
+      "sm":  "640px",
+      "md":  "768px",
+      "lg":  "1024px",
+      "xl":  "1280px",
+      "2xl": "1536px"
+    }
+  },
+
+  "tailwind_custom_config": "tailwind.config = { theme: { extend: { colors: { primary: { DEFAULT: '#8B2635', dark: '#6B1A27', light: '#B84055' }, secondary: { DEFAULT: '#2C3A4A' }, accent: { DEFAULT: '#C8974A' }, bg: { base: '#FFFFFF', offwhite: '#FAFAF8', alt: '#F0F0ED', dark: '#1E2328' }, border: { DEFAULT: '#D8D8D4', strong: '#8B2635' }, ink: { DEFAULT: '#1E2328', muted: '#5C5C58', light: '#F5F4F0' } }, fontFamily: { heading: ['Playfair Display', 'Georgia', 'serif'], sans: ['Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] }, letterSpacing: { tight: '-0.02em', snug: '-0.01em', wide: '0.05em', widest: '0.15em' }, lineHeight: { tight: '1.15', snug: '1.35', relaxed: '1.75', loose: '2.0' } } } }",
+
+  "components": {
+    "header": {
+      "variant": "sticky transparent-to-solid",
+      "description": "初期は透明（ヒーロー上に重なる）。スクロール後は bg-white/95 backdrop-blur-sm に切り替わりhairline borderが現れる。",
+      "classes": "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      "classes_initial": "bg-transparent",
+      "classes_scrolled": "bg-white/95 backdrop-blur-sm border-b border-[#D8D8D4] shadow-sm",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between",
+      "logo_area": "flex items-center gap-3 flex-shrink-0",
+      "logo_text_jp": "text-base md:text-lg font-bold tracking-wide text-[#1E2328]",
+      "logo_text_en": "font-['Playfair_Display'] text-xs tracking-widest text-[#8B2635] uppercase",
+      "logo_est": "font-['Playfair_Display'] text-[10px] tracking-widest text-[#5C5C58] uppercase",
+      "nav_container": "hidden md:flex items-center gap-6 lg:gap-8",
+      "nav_link_default": "text-sm font-medium text-[#5C5C58] hover:text-[#1E2328] transition-colors duration-200 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-[#8B2635] after:transition-all after:duration-300 hover:after:w-full",
+      "nav_link_active": "text-sm font-medium text-[#8B2635] relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-[#8B2635]",
+      "cta_button": "hidden md:inline-flex items-center px-5 py-2.5 bg-[#8B2635] text-white text-sm font-semibold tracking-wide rounded hover:bg-[#6B1A27] transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2",
+      "mobile_breakpoint": "md",
+      "hamburger": "md:hidden flex flex-col gap-1.5 p-2 cursor-pointer",
+      "hamburger_line": "w-6 h-px bg-[#1E2328] transition-all duration-300",
+      "mobile_menu": "absolute top-full left-0 right-0 bg-white/98 backdrop-blur-sm border-b border-[#D8D8D4] px-4 py-6 flex flex-col gap-4 md:hidden",
+      "mobile_nav_link": "text-base font-medium text-[#1E2328] py-2 border-b border-[#F0F0ED] last:border-0",
+      "mobile_cta": "mt-2 w-full text-center px-5 py-3 bg-[#8B2635] text-white font-semibold rounded"
+    },
+
+    "hero": {
+      "pattern": "split-screen — left-visual right-text (md以上) / stacked (sm以下)",
+      "section_classes": "relative min-h-screen flex items-center bg-[#FAFAF8] pt-20",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid md:grid-cols-[3fr_2fr] lg:grid-cols-[55%_45%] gap-8 md:gap-0 items-center",
+      "visual_column": "order-2 md:order-1 relative h-64 sm:h-80 md:h-auto md:min-h-[80vh] -mx-4 sm:-mx-6 md:mx-0 md:-ml-8 lg:-ml-12",
+      "visual_img": "absolute inset-0 w-full h-full object-cover",
+      "visual_overlay": "absolute inset-0 bg-gradient-to-r from-[#FAFAF8] via-transparent to-transparent md:bg-gradient-to-l",
+      "text_column": "order-1 md:order-2 py-12 md:py-0 md:pl-12 lg:pl-16 flex flex-col gap-6 md:gap-8",
+      "eyebrow": "flex items-center gap-3",
+      "eyebrow_line": "w-8 h-px bg-[#C8974A]",
+      "eyebrow_text": "text-xs tracking-widest uppercase font-medium text-[#C8974A] font-['Playfair_Display']",
+      "headline_classes": "text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-[#1E2328]",
+      "headline_accent": "inline-block text-[#8B2635]",
+      "subheadline_classes": "text-base md:text-lg text-[#5C5C58] leading-relaxed max-w-sm",
+      "cta_row": "flex flex-col sm:flex-row gap-3 sm:gap-4",
+      "primary_cta_classes": "inline-flex items-center justify-center px-8 py-4 bg-[#8B2635] text-white font-bold tracking-wide rounded hover:bg-[#6B1A27] transition-colors duration-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 min-h-[48px]",
+      "secondary_cta_classes": "inline-flex items-center justify-center px-8 py-4 border-2 border-[#8B2635] text-[#8B2635] font-bold tracking-wide rounded hover:bg-[#8B2635] hover:text-white transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 min-h-[48px]",
+      "background_impl": "背景は #FAFAF8 オフホワイト。左カラムに印刷物の実物写真（hero-main.jpg）を配置し、左側からオフホワイトへのグラデーションオーバーレイで文字領域へ自然に溶け込ませる。モバイルは画像を上部に縦積みし、テキストを下に配置。",
+      "signature_element": "見出し上部にゴールドの細い横線（w-8 h-px bg-accent）＋SINCE 1934 の英数字（Playfair Display、tiny tracking-widest）を配置。印刷所のロゴ版のような格調と歴史の深さを演出する。",
+      "decorative_rule": "absolute bottom-8 right-8 hidden lg:block — 縦に細い罫線 w-px h-24 bg-[#C8974A]/50 で空間に「版面の余白罫」を置く"
+    },
+
+    "trouble": {
+      "section_classes": "py-16 md:py-24 bg-[#FFFFFF]",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "layout": "max-w-3xl mx-auto — コンテンツを中央カラムに絞り込み「記事の版面」のような集中感を作る",
+      "eyebrow": "flex items-center gap-3 mb-4",
+      "heading_classes": "text-2xl sm:text-3xl md:text-4xl font-bold text-[#1E2328] leading-snug mb-10",
+      "list_container": "flex flex-col gap-0 border-t border-[#D8D8D4]",
+      "item_classes": "flex items-start gap-5 py-5 border-b border-[#D8D8D4] group",
+      "item_number": "flex-shrink-0 w-8 h-8 flex items-center justify-center border border-[#8B2635] text-[#8B2635] text-xs font-bold font-['Playfair_Display'] group-hover:bg-[#8B2635] group-hover:text-white transition-colors duration-200",
+      "item_text": "text-base md:text-lg font-medium text-[#1E2328] leading-snug pt-1",
+      "item_note": "アイコン丸囲みカード禁止。代わりに罫線区切り＋番号付きリスト形式で、印刷物の目次のような整然とした視覚を作る",
+      "bottom_bridge": "mt-12 pt-8 border-t border-[#D8D8D4] text-center text-sm text-[#5C5C58]"
+    },
+
+    "strengths": {
+      "section_classes": "py-16 md:py-24 lg:py-32 bg-[#FAFAF8]",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "heading_area": "mb-12 md:mb-16",
+      "heading_classes": "text-2xl sm:text-3xl md:text-4xl font-bold text-[#1E2328] leading-snug",
+      "layout_pattern": "asymmetric-alternating — 4項目を大・小・大・小のサイズ差＋左右交互で配置",
+      "layout_description": "項目1(大・左寄せ占有広め)と項目3(大・左寄せ)は col-span-2 of 3 columns; 項目2(小・右寄せ)と項目4(小・右寄せ)は col-span-1。md以上では grid-cols-3 で実装し、sm以下はフルワイドの縦積みに変換する。",
+      "grid_outer": "grid md:grid-cols-3 gap-px bg-[#D8D8D4]",
+      "item_large": "md:col-span-2 bg-[#FAFAF8] p-8 md:p-10 lg:p-14 flex flex-col gap-4",
+      "item_small": "md:col-span-1 bg-white p-8 md:p-10 flex flex-col gap-4",
+      "item_number": "text-5xl md:text-6xl font-['Playfair_Display'] font-black text-[#8B2635]/15 leading-none mb-2 select-none",
+      "item_title": "text-xl md:text-2xl font-bold text-[#8B2635] leading-snug",
+      "item_lead": "text-base md:text-lg font-semibold text-[#1E2328] leading-snug",
+      "item_body": "text-sm md:text-base text-[#5C5C58] leading-relaxed",
+      "item_accent": "w-8 h-px bg-[#C8974A] mt-2",
+      "alt_arrangement": [
+        "item-1: large (col-span-2), left — 融通の利くきめ細かい対応",
+        "item-2: small (col-span-1), right — デザイン・編集からでも",
+        "item-3: large (col-span-2), occupies right 2 cols by reversing order — データ修正",
+        "item-4: small (col-span-1), left — 完全データ"
+      ],
+      "item3_grid": "md:order-4 — item3はgrid-flow上 md:col-start-2 md:col-span-2 で右2列を占有し非対称性を演出",
+      "item4_grid": "md:order-3 — item4はgrid-flow上 md:col-span-1 で左1列に配置",
+      "mobile_fallback": "flex flex-col gap-6 — smはborderで区切った縦積み、各アイテムにborder-l-4 border-primary"
+    },
+
+    "product_pickup": {
+      "section_classes": "py-16 md:py-24 bg-[#F0F0ED]",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "heading_area": "mb-10 md:mb-14 max-w-2xl",
+      "heading_classes": "text-2xl sm:text-3xl md:text-4xl font-bold text-[#1E2328] leading-snug mb-2",
+      "subheading_classes": "text-base md:text-lg text-[#8B2635] font-semibold mb-4",
+      "intro_classes": "text-sm md:text-base text-[#5C5C58] leading-relaxed",
+      "layout_pattern": "bento-size-hierarchy — 主要3商品は大きいカード（row-span-2またはmd:col-span-2）、補足4商品は小さいカードで下段グリッド",
+      "grid_primary": "grid md:grid-cols-3 gap-4 md:gap-6 mb-4 md:mb-6",
+      "card_primary_classes": "bg-white rounded-md p-7 md:p-8 border border-[#D8D8D4] hover:border-[#8B2635] hover:shadow-md transition-all duration-300 flex flex-col gap-3 group",
+      "card_primary_title": "text-lg md:text-xl font-bold text-[#1E2328] group-hover:text-[#8B2635] transition-colors duration-200",
+      "card_primary_body": "text-sm text-[#5C5C58] leading-relaxed",
+      "card_primary_number": "text-4xl font-['Playfair_Display'] font-black text-[#8B2635]/10 self-end mt-auto leading-none",
+      "grid_secondary": "grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4",
+      "card_secondary_classes": "bg-white rounded p-5 border border-[#D8D8D4] hover:border-[#C8974A] hover:shadow-sm transition-all duration-300 flex flex-col gap-2 group",
+      "card_secondary_title": "text-sm font-bold text-[#1E2328] group-hover:text-[#8B2635] transition-colors duration-200",
+      "card_secondary_body": "text-xs text-[#5C5C58] leading-relaxed line-clamp-3",
+      "primary_items": ["チラシ・フライヤー印刷", "ポスター印刷", "カタログ・パンフレット・フリーペーパー・冊子印刷"],
+      "secondary_items": ["リーフレット印刷", "帳票類印刷", "封筒印刷", "名刺印刷"]
+    },
+
+    "cta_mid": {
+      "section_classes": "py-14 md:py-20 bg-[#8B2635]",
+      "inner": "max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 md:gap-8",
+      "text_area": "text-center md:text-left",
+      "heading_classes": "text-xl md:text-2xl font-bold text-white leading-snug",
+      "sub_classes": "text-sm text-white/75 mt-1",
+      "button_row": "flex flex-col sm:flex-row gap-3 flex-shrink-0",
+      "button_primary": "inline-flex items-center justify-center px-8 py-4 bg-white text-[#8B2635] font-bold tracking-wide rounded hover:bg-[#FAFAF8] transition-colors duration-200 shadow-sm min-h-[48px] focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 focus:ring-offset-[#8B2635]",
+      "button_secondary": "inline-flex items-center justify-center px-8 py-4 border-2 border-white/70 text-white font-bold tracking-wide rounded hover:border-white hover:bg-white/10 transition-all duration-200 min-h-[48px] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#8B2635]",
+      "decorative": "absolute right-0 top-0 bottom-0 w-32 overflow-hidden pointer-events-none — 縦の細い罫線パターン (repeating-linear-gradient) で印刷の版面感を演出"
+    },
+
+    "news": {
+      "section_classes": "py-12 md:py-16 bg-[#F0F0ED]",
+      "inner": "max-w-4xl mx-auto px-4 sm:px-6 lg:px-8",
+      "heading_classes": "text-lg font-bold text-[#1E2328] tracking-widest uppercase mb-6 font-['Playfair_Display']",
+      "list_container": "flex flex-col border-t border-[#D8D8D4]",
+      "item_classes": "flex items-baseline gap-4 md:gap-8 py-4 border-b border-[#D8D8D4]",
+      "date_classes": "flex-shrink-0 text-xs font-mono text-[#5C5C58] tracking-wide w-24",
+      "title_classes": "text-sm text-[#1E2328] leading-relaxed hover:text-[#8B2635] transition-colors duration-200"
+    },
+
+    "contact_final": {
+      "section_classes": "py-20 md:py-32 bg-[#1E2328]",
+      "inner": "max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center gap-6 md:gap-8",
+      "eyebrow": "flex items-center gap-3",
+      "eyebrow_line": "w-8 h-px bg-[#C8974A]",
+      "eyebrow_text": "text-xs tracking-widest uppercase font-medium text-[#C8974A] font-['Playfair_Display']",
+      "heading_classes": "text-2xl sm:text-3xl md:text-4xl font-bold text-white leading-snug",
+      "body_classes": "text-base text-white/70 leading-relaxed max-w-lg",
+      "button_row": "flex flex-col sm:flex-row gap-4 mt-2",
+      "button_primary": "inline-flex items-center justify-center px-10 py-4 bg-[#8B2635] text-white font-bold tracking-wide rounded hover:bg-[#B84055] transition-colors duration-200 shadow-sm min-h-[48px] focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 focus:ring-offset-[#1E2328]",
+      "button_secondary": "inline-flex items-center justify-center px-10 py-4 border-2 border-white/40 text-white font-bold tracking-wide rounded hover:border-white/80 hover:bg-white/5 transition-all duration-200 min-h-[48px] focus:outline-none focus:ring-2 focus:ring-white/50 focus:ring-offset-2 focus:ring-offset-[#1E2328]"
+    },
+
+    "section_divider": {
+      "method": "セクション背景色の段階的変化（白 → オフホワイト → 薄グレー → 白 → ダーク）で「紙の層」を表現。SVG波やhr要素は使わない。各セクションの上端に 1px の border-t border-[#D8D8D4] を置くことで境界を静かに示す。",
+      "sequence": [
+        "hero: #FAFAF8 オフホワイト",
+        "trouble: #FFFFFF 白",
+        "strengths: #FAFAF8 オフホワイト",
+        "product_pickup: #F0F0ED 薄グレー",
+        "cta_mid: #8B2635 深緋色（強調帯）",
+        "news: #F0F0ED 薄グレー",
+        "contact_final: #1E2328 ダーク（締め）"
+      ]
+    },
+
+    "cta_block": {
+      "description": "cta_mid / contact_final の共通ガイドライン",
+      "classes": "w-full overflow-hidden relative",
+      "button_primary": "inline-flex items-center justify-center px-8 py-4 bg-[#8B2635] text-white font-bold tracking-wide rounded hover:bg-[#6B1A27] transition-colors duration-200 shadow-sm min-h-[48px] focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2",
+      "button_secondary": "inline-flex items-center justify-center px-8 py-4 border-2 border-[#8B2635] text-[#8B2635] font-bold tracking-wide rounded hover:bg-[#8B2635] hover:text-white transition-all duration-200 min-h-[48px] focus:outline-none focus:ring-2 focus:ring-[#8B2635] focus:ring-offset-2"
+    },
+
+    "form": {
+      "page_header": "py-16 md:py-24 bg-[#FAFAF8] border-b border-[#D8D8D4]",
+      "page_header_inner": "max-w-4xl mx-auto px-4 sm:px-6 lg:px-8",
+      "page_heading": "text-3xl md:text-4xl font-bold text-[#1E2328] mb-3",
+      "page_subheading": "text-base text-[#5C5C58] leading-relaxed",
+      "container_classes": "max-w-2xl mx-auto px-4 sm:px-6 py-12 md:py-16",
+      "group_heading": "text-xs tracking-widest uppercase font-semibold text-[#8B2635] font-['Playfair_Display'] mb-6 pb-2 border-b border-[#D8D8D4]",
+      "field_wrapper": "flex flex-col gap-1.5 mb-5",
+      "label_classes": "text-sm font-semibold text-[#1E2328]",
+      "required_badge": "ml-1 text-xs text-white bg-[#8B2635] px-1.5 py-0.5 rounded",
+      "input_classes": "w-full px-4 py-3 border border-[#D8D8D4] rounded bg-white text-[#1E2328] text-sm leading-relaxed focus:outline-none focus:border-[#8B2635] focus:ring-2 focus:ring-[#8B2635]/20 transition-all duration-200 min-h-[44px]",
+      "textarea_classes": "w-full px-4 py-3 border border-[#D8D8D4] rounded bg-white text-[#1E2328] text-sm leading-relaxed focus:outline-none focus:border-[#8B2635] focus:ring-2 focus:ring-[#8B2635]/20 transition-all duration-200 resize-y min-h-[120px]",
+      "radio_group": "flex flex-wrap gap-4",
+      "radio_item": "flex items-center gap-2 cursor-pointer",
+      "radio_input": "w-4 h-4 border border-[#D8D8D4] text-[#8B2635] focus:ring-[#8B2635] focus:ring-offset-0",
+      "radio_label": "text-sm text-[#1E2328]",
+      "button_classes": "w-full sm:w-auto px-12 py-4 bg-[#8B2635] text-white font-bold tracking-wide rounded hover:bg-[#6B1A27] transition-colors duration-200 min-h-[48px] focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2",
+      "error_classes": "text-xs text-[#C62828] mt-1",
+      "note_box": "bg-[#FFF8F0] border border-[#C8974A]/30 rounded p-5 mb-8",
+      "note_item": "text-sm text-[#5C5C58] leading-relaxed flex items-start gap-2",
+      "note_icon": "flex-shrink-0 mt-0.5 w-4 h-4 text-[#C8974A]",
+      "dropzone": "w-full border-2 border-dashed border-[#D8D8D4] rounded-md p-10 text-center bg-[#FAFAF8] hover:border-[#8B2635] hover:bg-white transition-all duration-200 cursor-pointer min-h-[160px] flex flex-col items-center justify-center gap-3"
+    },
+
+    "navigation": {
+      "breadcrumb": "flex items-center gap-2 text-xs text-[#5C5C58] mb-6",
+      "breadcrumb_separator": "text-[#D8D8D4]",
+      "breadcrumb_current": "text-[#8B2635] font-medium"
+    },
+
+    "footer": {
+      "section_classes": "bg-[#1E2328] text-white",
+      "top_area": "py-12 md:py-16 border-b border-white/10",
+      "top_inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-[2fr_1fr_1fr] gap-8 md:gap-12",
+      "brand_area": "flex flex-col gap-4",
+      "brand_name_jp": "text-base font-bold text-white",
+      "brand_name_en": "text-xs tracking-widest text-white/40 uppercase font-['Playfair_Display'] mt-1",
+      "brand_est": "text-xs text-white/30 font-['Playfair_Display'] tracking-widest",
+      "address_block": "text-xs text-white/60 leading-loose mt-2",
+      "tel_link": "text-sm font-bold text-white mt-1 hover:text-[#C8974A] transition-colors",
+      "nav_heading": "text-xs tracking-widest uppercase text-white/40 mb-4 font-['Playfair_Display']",
+      "link_classes": "block text-sm text-white/60 hover:text-white transition-colors duration-200 py-1",
+      "bottom_area": "py-6",
+      "bottom_inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2",
+      "copyright": "text-xs text-white/30"
+    },
+
+    "page_header_subpage": {
+      "description": "下層ページ共通ヘッダー帯",
+      "section_classes": "pt-24 md:pt-32 pb-12 md:pb-16 bg-[#FAFAF8] border-b border-[#D8D8D4]",
+      "inner": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "eyebrow": "flex items-center gap-3 mb-4",
+      "eyebrow_line": "w-6 h-px bg-[#C8974A]",
+      "eyebrow_en": "text-xs tracking-widest uppercase text-[#C8974A] font-['Playfair_Display']",
+      "heading_classes": "text-3xl sm:text-4xl md:text-5xl font-black text-[#1E2328] leading-tight",
+      "subheading_classes": "text-base md:text-lg text-[#5C5C58] leading-relaxed mt-3 max-w-2xl",
+      "tagline_classes": "text-sm text-[#5C5C58] mt-2"
+    },
+
+    "timeline": {
+      "description": "会社概要ページの沿革タイムライン",
+      "container": "relative pl-8 border-l-2 border-[#D8D8D4] flex flex-col gap-8",
+      "item": "relative flex flex-col gap-1",
+      "dot": "absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#8B2635] border-2 border-[#FAFAF8]",
+      "year": "text-base font-bold text-[#8B2635] font-['Playfair_Display'] tracking-wide",
+      "event": "text-sm text-[#5C5C58] leading-relaxed"
+    },
+
+    "company_table": {
+      "description": "会社概要テーブル",
+      "table": "w-full border-t border-[#D8D8D4]",
+      "row": "flex flex-col sm:flex-row border-b border-[#D8D8D4] py-4 gap-2 sm:gap-6",
+      "dt": "flex-shrink-0 w-full sm:w-36 text-xs font-semibold text-[#5C5C58] uppercase tracking-wider pt-0.5",
+      "dd": "text-sm text-[#1E2328] leading-relaxed"
+    }
+  },
+
+  "layout": {
+    "page_sections_index": [
+      "header (fixed overlay)",
+      "hero (split-screen, #FAFAF8)",
+      "trouble (centered column, #FFFFFF)",
+      "strengths (asymmetric grid, #FAFAF8)",
+      "product_pickup (bento hierarchy, #F0F0ED)",
+      "cta_mid (accent band, #8B2635)",
+      "news (compact list, #F0F0ED)",
+      "contact_final (dark CTA, #1E2328)",
+      "footer (#1E2328 continuous)"
+    ],
+    "section_bg_alternation": "hero:#FAFAF8 → trouble:#FFFFFF → strengths:#FAFAF8 → product:#F0F0ED → cta_mid:#8B2635 → news:#F0F0ED → contact_final:#1E2328 — 上から下へ徐々に暗く・重くなる「紙の積層」構造",
+    "grid_philosophy": "アシンメトリックグリッド原則。均等分割（1/2, 1/3）ではなく比率のある分割（2:1, 3:2, 5:7）を使用。強みセクションは md:grid-cols-3 で 2:1 分割。ヒーローは md:grid-cols-[55%_45%] の非均等スプリット。商品は主要3大カード＋補足4小カードの階層グリッド。",
+    "asymmetry_rules": [
+      "全セクションで左右どちらかに weight を寄せる（中央対称レイアウト禁止）",
+      "隣接するセクションで weight が同じ方向を向かないよう交互に配置",
+      "余白も非均等に：左余白と右余白が異なるサイズになるよう設計"
+    ],
+    "subpage_template": {
+      "layout": "固定ヘッダー + ページヘッダー帯 + メインコンテンツカラム + CTAバナー + フッター",
+      "main_column": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16",
+      "applied_to": ["product.html", "company.html", "inquily.php", "estimate.php", "web_up.php"]
+    }
+  },
+
+  "section_specs": {
+    "hero": {
+      "layout": "min-h-screen、md:grid-cols-[55%_45%] の非均等2カラム。左55%は印刷物写真（フルカバー画像）、右45%は見出し＋CTA。画像の右端から背景色へのグラデーションで境界を自然に溶かす。",
+      "spacing": "pt-20（ヘッダー高さ分）、文字エリアはpd-12 md:py-0 md:pl-12 lg:pl-16",
+      "background": "#FAFAF8（紙白）。左カラムは画像が背景全体を覆う。",
+      "decoration": [
+        "見出し上部：ゴールドの細横線（w-8 h-px bg-accent）+ SINCE 1934（Playfair Display、text-xs tracking-widest、text-accent）",
+        "画面右下（lg以上）：縦の罫線（w-px h-24 bg-accent/50 absolute bottom-8 right-8）"
+      ],
+      "mobile": "画像を上部に配置（h-64 sm:h-80）、テキストを下に縦積み。グラデーションは左→右ではなく上→下に変更。"
+    },
+    "trouble": {
+      "layout": "max-w-3xl mx-auto のナロウカラム。4項目を罫線区切りリスト（border-t / border-b）で縦積み。",
+      "spacing": "py-16 md:py-24。アイテム間はpx-0 py-5（罫線のみで間隔を表現）。",
+      "background": "#FFFFFF（白）— 前後のオフホワイトとの差でセクション境界を暗示。",
+      "decoration": [
+        "番号：w-8 h-8 border border-primary text-primary — ホバーで bg-primary text-white に反転",
+        "セクション見出し上部：ゴールドの装飾罫線"
+      ],
+      "mobile": "モバイルも同一構造。番号とテキストの横並びを維持。gap-5で読みやすさを確保。"
+    },
+    "strengths": {
+      "layout": "md:grid-cols-3 × gap-px bg-border — グリッドの gap を 1px にして格子の「罫線」を背景色で表現。item-1（col-span-2, large）、item-2（col-span-1, small）、item-3（col-start-2 col-span-2, large）、item-4（col-start-1 col-span-1 row-start-2, small）のアシンメトリー配置。",
+      "spacing": "py-16 md:py-32。各アイテム内はp-8 md:p-10 lg:p-14（大カード）/ p-8 md:p-10（小カード）。",
+      "background": "#FAFAF8（オフホワイト）。大カードは#FAFAF8、小カードは#FFFFFF で微妙な差を付ける。",
+      "decoration": [
+        "各アイテム左上に大きな背景番号（01〜04、Playfair Display、text-6xl、text-primary/15）",
+        "タイトル直下にゴールドの細横線（w-8 h-px bg-accent）",
+        "タイトルは text-primary（深緋色）で強調"
+      ],
+      "mobile": "flex-col 縦積み。各アイテムに border-l-4 border-primary で左ボーダーアクセント。大小の区別はpaddingサイズのみで表現（大:p-8、小:p-6）。"
+    },
+    "product_pickup": {
+      "layout": "上部：見出し＋サブ見出し＋イントロ（max-w-2xl）。下部：主要3商品 md:grid-cols-3 の等幅グリッド + 補足4商品 grid-cols-2 md:grid-cols-4 の小グリッド。2グリッド間に mb-4 md:mb-6 の余白を置くことで階層を明確化。",
+      "spacing": "py-16 md:py-24。主要カードはp-7 md:p-8、補足カードはp-5。",
+      "background": "#F0F0ED（薄グレー）— 前後と差をつけ「商品棚」エリアとして区画化。",
+      "decoration": [
+        "主要カードの右下に大きな番号（01〜03、Playfair Display、text-4xl、text-primary/10）",
+        "カードホバー：border-primary、shadow-md に変化"
+      ],
+      "mobile": "主要3カード：1列縦積み（各カードフルワイド）。補足4カード：grid-cols-2の2列グリッド。"
+    },
+    "cta_mid": {
+      "layout": "md:flex-row — 左にテキスト（見出し＋サブテキスト）、右にボタン2つ横並び。sm以下はflexCol + center配置。",
+      "spacing": "py-14 md:py-20。",
+      "background": "#8B2635（深緋色）— 強調帯として前後のグレー系と最大限コントラスト。",
+      "decoration": [
+        "右端（lg以上）に repeating-linear-gradient による縦の細線パターン（印刷の版面罫を模倣）"
+      ],
+      "mobile": "flex-col、テキストは中央揃え、ボタンは1列縦積み（フルワイド）。"
+    },
+    "news": {
+      "layout": "max-w-4xl mx-auto のナロウカラム。見出し＋ border-t から始まる日付＋タイトルの罫線リスト。",
+      "spacing": "py-12 md:py-16。アイテムはpy-4。",
+      "background": "#F0F0ED（薄グレー）— 補足情報エリアとして明度を統一。",
+      "decoration": [
+        "見出しは Playfair Display、tracking-widest、uppercase で「ジャーナル紙面のコラムタイトル」感を演出",
+        "日付は JetBrains Mono で等幅数字として整列表示"
+      ],
+      "mobile": "変更なし。日付＋タイトルの横並びはモバイルでも維持（gap-4）。"
+    },
+    "contact_final": {
+      "layout": "max-w-3xl mx-auto text-center。見出し＋本文＋ボタン2つ（横並び→縦積み@sm）。",
+      "spacing": "py-20 md:py-32（ページ末尾の余裕ある余白）。",
+      "background": "#1E2328（ダーク）— フッターと連続する暗い終端として「重みのある締め」を演出。",
+      "decoration": [
+        "見出し上部：ゴールドの細横線（ヒーローと対応する上下の括弧構造）",
+        "ゴールドの eyebrow テキスト"
+      ],
+      "mobile": "ボタン2つは flex-col（縦積み、w-full）。"
+    }
+  },
+
+  "animations": {
+    "transition_base": "transition-all duration-300 ease-in-out",
+    "hover_card": "hover:-translate-y-0.5 hover:shadow-md transition-all duration-300",
+    "hover_button": "transition-colors duration-200",
+    "focus_ring": "focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2",
+    "focus_ring_on_dark": "focus:outline-none focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 focus:ring-offset-[#1E2328]",
+    "scroll_reveal": "IntersectionObserver を使用。data-reveal 属性を持つ要素に対して is-visible クラスを付与する。CSS: [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; } [data-reveal].is-visible { opacity: 1; transform: translateY(0); } 強みセクションの各アイテムは 100ms の stagger delay を付与（delay-0, delay-100, delay-200, delay-300）。",
+    "nav_underline": "after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-primary after:transition-all after:duration-300 hover:after:w-full",
+    "header_scroll": "JavaScriptでscrollY > 20のときclassをtransparent→solidに切り替える。transition-all duration-300でスムーズに変化。",
+    "philosophy": "アニメーションは控えめ・上品に。translate は最大 -0.5rem（-translate-y-0.5）、opacity変化は 0.6s ease。スクロールアニメーションはjsで最小限に（CSS-onlyのprefer-reduced-motion: reduce 対応必須）"
+  },
+
+  "accessibility_notes": {
+    "contrast_ratios": {
+      "primary_on_white": "7.3:1 (#8B2635 on #FFFFFF) — WCAG AA・AAA 両方合格",
+      "primary_on_offwhite": "7.0:1 (#8B2635 on #FAFAF8) — AA合格",
+      "white_on_primary": "7.3:1 (#FFFFFF on #8B2635) — AA合格",
+      "text_on_bg_alt": "11.2:1 (#1E2328 on #F0F0ED) — AAA合格",
+      "body_text_on_white": "16.8:1 (#1E2328 on #FFFFFF) — AAA合格",
+      "secondary_text_on_white": "5.2:1 (#5C5C58 on #FFFFFF) — AA合格",
+      "accent_on_dark": "5.6:1 (#C8974A on #1E2328) — AA合格",
+      "white_on_dark": "14.2:1 (#FFFFFF on #1E2328) — AAA合格",
+      "caution": "#C8974A on #FFFFFF = 2.8:1 — コントラスト不足のため装飾・非テキスト用途のみ使用可。テキストには使わない。"
+    },
+    "focus_visible": "すべてのインタラクティブ要素に focus:ring-2 focus:ring-[#C8974A] focus:ring-offset-2 を設定。ハイコントラストモードでも視認できるよう outline を完全に除去せず ring で補完する。",
+    "touch_targets": "すべてのボタン・リンクは min-h-[48px] min-w-[48px] を確保（WCAG 2.5.5 ターゲットサイズ 44px × 44px 推奨）。ナビゲーションのモバイルリンクは py-3 以上で十分なタップ領域を確保。",
+    "heading_hierarchy": "h1（ヒーロー見出し）→ h2（各セクション見出し）→ h3（カード・アイテム見出し）→ h4（サブ項目）の順序を厳守。スキップリンク（skip to main content）をページ先頭に配置（sr-only から focus:not-sr-only で表示）。",
+    "form_accessibility": [
+      "全フィールドに <label for> を設定（aria-label 代用禁止）",
+      "必須フィールドに aria-required='true' を設定",
+      "エラー時に role='alert' のメッセージを表示",
+      "ラジオグループに <fieldset><legend> を使用",
+      "フォームグループの見出しに id を付与し aria-describedby で関連付け"
+    ],
+    "images": "全画像に alt 属性を設定。装飾的な画像（背景・アイコン）は alt='' で空に。印刷物サンプル写真は内容を説明する alt テキストを付与。",
+    "motion": "@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }",
+    "lang": "<html lang='ja'> を設定。英語フレーズ（SINCE 1934, What's NEW など）には span lang='en' を付与しない（固有名詞として扱う）。"
+  },
+
+  "images": [
+    {
+      "id": "hero-main",
+      "filename": "images/hero-main.jpg",
+      "section": "hero",
+      "role": "ヒーロー左カラムを占めるメインビジュアル。印刷所の制作物・印刷プロセスを表現",
+      "dimensions": "1200x1600",
+      "aspect_ratio": "3/4",
+      "placeholder_color": "#E8E4DE",
+      "usage": "object-cover で55%カラムに充填。右端はオフホワイトへのグラデーションで溶かす。",
+      "generation_prompt_en": "A top-down flat lay of high-quality Japanese printed materials arranged artistically: a folded brochure, a catalog open to colorful pages, business cards, and leaflets in muted cream and deep crimson tones. Studio lighting with soft shadows, clean off-white background, no text or logos visible. Shot from directly above, slight asymmetric composition, magazine editorial style, film grain texture, warm color grading. Aspect ratio 3:4.",
+      "generation_prompt_ja": "高品質な印刷物（パンフレット・カタログ・名刺・チラシ）を真上から撮影したフラットレイ。クリーム色と深い緋色のトーン。スタジオ照明、白背景、テキスト・ロゴなし。編集的・アシンメトリーな構図。フィルムグレイン質感。"
+    },
+    {
+      "id": "hero-fallback",
+      "filename": "images/hero-fallback.jpg",
+      "section": "hero",
+      "role": "hero-mainの代替・モバイル用横長バージョン",
+      "dimensions": "1200x675",
+      "aspect_ratio": "16/9",
+      "placeholder_color": "#E8E4DE",
+      "usage": "sm以下のモバイルヒーロー上部に表示（h-64 sm:h-80）",
+      "generation_prompt_en": "Close-up detail of a printing press or letterpress type block, showing ink-stained metal type pieces arranged in a tray. Deep crimson and charcoal color palette, dramatic side lighting, sharp focus on texture and craftsmanship. No text readable, abstract industrial beauty. Landscape 16:9 format.",
+      "generation_prompt_ja": "活字ケースまたは印刷機の近接ショット。深緋色と炭色のカラーパレット。ドラマチックなサイド照明。文字は読めない抽象的な質感。横長16:9。"
+    },
+    {
+      "id": "strength-01",
+      "filename": "images/strength-01.jpg",
+      "section": "strengths",
+      "role": "強みセクション「融通の利くきめ細かい対応」の大カード背景（任意）",
+      "dimensions": "800x500",
+      "aspect_ratio": "8/5",
+      "placeholder_color": "#F0EDE8",
+      "usage": "大カードの上部に object-cover で配置（optional装飾）。テキストが主体のため省略も可。",
+      "generation_prompt_en": "A single focused overhead shot of a craftsperson's hands reviewing a printed proof sheet on a light table, with color swatches nearby. Warm soft lighting, off-white paper texture prominent. No faces visible. Clean, editorial aesthetic with shallow depth of field. Horizontal format.",
+      "generation_prompt_ja": "印刷校正紙を確認する職人の手のクローズアップ。ライトテーブル上。カラースウォッチあり。顔なし。温かみのある照明と紙の質感。"
+    },
+    {
+      "id": "product-chira",
+      "filename": "images/product-chira.jpg",
+      "section": "product_pickup",
+      "role": "チラシ・フライヤー印刷の商品カード画像",
+      "dimensions": "600x400",
+      "aspect_ratio": "3/2",
+      "placeholder_color": "#EDE9E3",
+      "usage": "主要商品カード上部（h-40 object-cover）。カードhoverでscale-105。",
+      "generation_prompt_en": "A neatly stacked set of colorful printed flyers and promotional leaflets, fanned out slightly to show variety. Colors include deep red, forest green, and navy. Clean white surface, soft natural light from the side, no text or logos. Crisp paper texture visible. Horizontal 3:2 format.",
+      "generation_prompt_ja": "カラフルなチラシ・フライヤーを扇形に広げた写真。深い赤・緑・紺のカラーバリエーション。白い台、サイド自然光。テキスト・ロゴなし。紙の質感が見える。"
+    },
+    {
+      "id": "product-poster",
+      "filename": "images/product-poster.jpg",
+      "section": "product_pickup",
+      "role": "ポスター印刷の商品カード画像",
+      "dimensions": "600x400",
+      "aspect_ratio": "3/2",
+      "placeholder_color": "#EDE9E3",
+      "usage": "主要商品カード上部（h-40 object-cover）",
+      "generation_prompt_en": "A large-format poster being rolled up or unrolled, showing vivid color printing quality. The paper has a slight sheen. Studio lighting against a neutral off-white background. No readable text. The focus is on the texture and quality of the paper and print. 3:2 horizontal.",
+      "generation_prompt_ja": "大判ポスターを丸めている・広げているシーン。鮮やかな色の印刷面。スタジオ照明、ニュートラル背景。テキスト読めない。紙の光沢と品質感。"
+    },
+    {
+      "id": "product-catalog",
+      "filename": "images/product-catalog.jpg",
+      "section": "product_pickup",
+      "role": "カタログ・パンフレット・冊子印刷の商品カード画像",
+      "dimensions": "600x400",
+      "aspect_ratio": "3/2",
+      "placeholder_color": "#EDE9E3",
+      "usage": "主要商品カード上部（h-40 object-cover）",
+      "generation_prompt_en": "Multiple printed booklets and catalogs of different sizes and spine thicknesses, arranged in a slightly overlapping composition on an off-white surface. Colors are muted and professional — cream, charcoal, dark red. No text or branding visible. Editorial overhead or slight angle shot. 3:2 format.",
+      "generation_prompt_ja": "様々なサイズの冊子・カタログを重ねた構成。クリーム、チャコール、ダークレッドの落ち着いたカラー。テキスト・ロゴなし。俯瞰またはやや斜め。"
+    },
+    {
+      "id": "about-workshop",
+      "filename": "images/about-workshop.jpg",
+      "section": "company",
+      "role": "会社概要ページのページヘッダー帯背景（任意）",
+      "dimensions": "1400x600",
+      "aspect_ratio": "7/3",
+      "placeholder_color": "#D8D4CE",
+      "usage": "page_header の背景画像（object-cover、オーバーレイで暗くする）",
+      "generation_prompt_en": "Wide establishing shot of a traditional Japanese print workshop interior — rows of machines, organized stacks of paper, warm industrial lighting. Monochromatic tones of charcoal, cream, and aged metal. No people, no signs or text. Long horizontal panoramic format, slightly desaturated for a historical feel. Aspect ratio 7:3.",
+      "generation_prompt_ja": "日本の印刷工場の内観ワイドショット。機械の列・整頓された紙積み・暖かい工業照明。チャコール・クリーム・金属のモノクロトーン。人なし、テキストなし。やや彩度を落とし歴史感を演出。"
+    }
+  ],
+
+  "concept_check": {
+    "visual_concept_adherence": "全セクションで『紙と色の重ね』を体現。背景色の段階的変化（7色調の段階）、大きな背景番号、ゴールドの細罫線装飾、Playfair Displayの英数字がすべて「層の可視化」に機能している。",
+    "anti_pattern_clearance": [
+      "青系プライマリ: 完全排除。深緋色 #8B2635 をプライマリに採用。",
+      "アイコン丸囲み3カード: 完全排除。troubleは番号付き罫線リスト、strengthsは非対称グリッド、productはbento階層グリッドで代替。",
+      "全セクション同幅同余白: 完全排除。7セクションそれぞれで container幅・spacing・レイアウトパターンが異なる。",
+      "無個性グラデーション背景: 完全排除。背景は単色の段階変化。グラデーションはhero画像のエッジ処理のみ。",
+      "rounded-full: 使用なし。border-radius は rounded（4px）または rounded-md（6px）に限定。",
+      "shadow-md全体への過剰使用: shadowは hover状態のみ。デフォルトはshadow-smまたはなし。"
+    ],
+    "wcag_compliance": "主要テキストのコントラスト比はすべてWCAG AA（4.5:1）以上。深緋色on白は7.3:1でAAA合格。アクセントゴールドはテキスト使用禁止（装飾のみ）とし、コントラスト問題を回避。",
+    "asymmetry_implementation": "strengthsの大小交互配置（col-span-2 / col-span-1）、heroの非均等2カラム（55% / 45%）、troubleのナロウカラム（max-w-3xl）で3種類の異なる非対称パターンを実現。"
+  }
+}

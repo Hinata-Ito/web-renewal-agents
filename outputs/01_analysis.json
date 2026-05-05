@@ -1,0 +1,378 @@
+{
+  "stage": "01_analysis",
+  "url": "https://hiranoinsatsu.co.jp/",
+  "timestamp": "2026-05-05T00:00:00+09:00",
+  "content": {
+    "nav": [
+      "ホーム",
+      "商品一覧",
+      "データ入稿",
+      "無料お見積もり",
+      "お問い合わせ",
+      "会社概要"
+    ],
+    "nav_links": [
+      { "label": "ホーム", "href": "index.html" },
+      { "label": "商品一覧", "href": "product.html" },
+      { "label": "データ入稿", "href": "web_up.php" },
+      { "label": "無料お見積もり", "href": "estimate.php" },
+      { "label": "お問い合わせ", "href": "inquily.php" },
+      { "label": "会社概要", "href": "company.html" }
+    ],
+    "hero": {
+      "heading": "「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+      "subheading": null,
+      "cta_primary": null,
+      "cta_secondary": null
+    },
+    "sections": [
+      {
+        "id": "strengths",
+        "heading": "ヒラノ印刷の強み",
+        "body": null,
+        "items": [
+          {
+            "title": "融通の利くきめ細かい対応",
+            "description": "「すぐに見積もりが欲しい」「価格面でどうにかならないか」など小規模だからこそできる融通の利く対応を心がけております。お客様の、または御社の印刷工場としてご協力させて頂きます。納期・品質・価格などお困りの事がございましたら是非一度ご相談させてください。"
+          },
+          {
+            "title": "デザイン・編集からでも",
+            "description": "名簿、取扱説明書などの冊子物もデータを活用してスピーディーに仕上げます。もちろんチラシ、ポスター、新聞広告、広報紙、社内報など、雰囲気に合わせたデザインで編集いたします。レイアウトや文字組みなどは経験と技術で品質が違ってきます。実績あるスタッフがお客様のイメージをカタチに仕上げていきます。印刷物作成に慣れていない委員会の方々のご不安や心配事にも親身に対応させて頂きます。"
+          },
+          {
+            "title": "「データ修正」",
+            "description": "編集したけど、どうもピンとこない、どう直せばいいのかよく分からない、1色で作成したけど2色にして欲しい…など、最終調整をしてから印刷するサービスです。 Office系で作成されたWindowsデータもタイトルなどを変え、画像の色調整をすると見栄えがグンと変わります。 印刷物は用途によって文字使い、色使いが大きく異なります。エンドユーザーのニーズとお客様の要望に合わせ、蓄積されたノウハウを生かし、より効果のある印刷物にするお手伝いをさせていただきます。"
+          },
+          {
+            "title": "「完全データ」",
+            "description": "「完全データ」とはいっても、実際、日付や曜日の間違い、塗り足しの不備など「完全」ではないことが多々あります。文字の間違いなどは第三者が見ると気付くことが多いのです。 私たちは、プロの目線で最終的な仕上がりを想定しながら出力データを確認し、もし不備や疑問点が有ればお客様にご確認を取り、出来る範囲内で修正させていただきます。再入稿などの手間と時間のロスを省き納品までのスムーズな流れを目指します。"
+          }
+        ]
+      },
+      {
+        "id": "trouble",
+        "heading": "こんなお困り事はありませんか？",
+        "body": null,
+        "items": [
+          { "title": "WordやExcelのデータを印刷・製本したい", "description": null },
+          { "title": "印刷データとして問題ないのか不安…", "description": null },
+          { "title": "背表紙や塗り足しが作成できない", "description": null },
+          { "title": "表紙だけカラーで印刷したいのですが", "description": null }
+        ]
+      },
+      {
+        "id": "news",
+        "heading": "What's NEW",
+        "body": null,
+        "items": [
+          {
+            "date": "2022-08-31",
+            "title": "9月15日よりマクアケサイトにてオリジナルメモ帳「なんメモ」を先行発売"
+          },
+          {
+            "date": "2018-10-03",
+            "title": "データ入稿ページ更新"
+          },
+          {
+            "date": "2018-10-01",
+            "title": "ホームページ開設"
+          }
+        ]
+      },
+      {
+        "id": "product",
+        "heading": "商品一覧",
+        "subheading": "デザインからでも印刷からでも",
+        "intro": "カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。",
+        "body": null,
+        "items": [
+          {
+            "title": "チラシ・フライヤー印刷",
+            "description": "新聞折込や店頭設置、街頭配布、ポスティングなど、宣伝・販促・PRの手段として最も流通している印刷物です。カラーは1色～4色まで、両面印刷や片面印刷、サイズ、用紙などお客様のご要望に合わせて承ります。用途に合わせた印刷用紙のご提案もさせていただきますのでご遠慮なくご相談ください。コストを抑えるためには、部数が少ない場合はオンデマンド印刷、大部数はオフセット印刷がおススメです。プロのDTPデザイナーによるリーズナブルで高品質なデザイン制作も承ります。"
+          },
+          {
+            "title": "ポスター印刷",
+            "description": "掲載場所・掲載期間に合わせた紙質をご提案させていただきます。例えば、屋外ポスターは、水に濡れても破れない強度をもつ「スーパーユポ®」での印刷をおすすめします。スーパーユポ®は耐久性・耐水性に非常に優れた特殊紙なので、風雨にさらされる屋外での使用に最適です。"
+          },
+          {
+            "title": "カタログ・パンフレット・フリーペーパー・冊子印刷",
+            "description": "商品カタログ、製品カタログ、会社案内、取扱説明書などの小冊子の印刷物です。ページ数による製本方法や用紙の選択などは、使い勝手の良い冊子作成するために非常に重要です。"
+          },
+          {
+            "title": "リーフレット印刷",
+            "description": "説明・案内・宣伝広告など１枚の紙に刷られた印刷物です。２つ折りや３つ折りなどにして案内やお知らせとして需要の高いツールです。"
+          },
+          {
+            "title": "帳票類印刷",
+            "description": "会社・お店などで必要不可欠の伝票。請求書・見積書・領収書・納品書・契約書などの伝票印刷を低価格・高品質でご提供いたします。"
+          },
+          {
+            "title": "封筒印刷",
+            "description": "会社名などの入った封筒を各サイズお取扱いいたします。リーズナブルに美しい仕上がりでご提供いたします。"
+          },
+          {
+            "title": "名刺印刷",
+            "description": "低価格で高品質な名刺が印刷できるオンデマンド印刷では、10部からご注文できて、当日発送・近郊なら当日納品にも対応！"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "heading": "お問い合わせはこちらからどうぞ",
+        "body": "商品・サービスについてのご質問ご相談など、お問合わせは以下のフォームよりお気軽にご連絡ください。",
+        "intro": "お問い合わせフォームに必要事項を入力してください",
+        "form_fields": [
+          { "label": "お問合わせ内容", "type": "textarea", "placeholder": null, "required": true },
+          { "label": "ご依頼主・会社名", "type": "text", "placeholder": null, "required": true },
+          { "label": "ご担当者名", "type": "text", "placeholder": null, "required": false },
+          { "label": "E-mail", "type": "email", "placeholder": null, "required": true },
+          { "label": "郵便番号", "type": "text", "placeholder": "〒－", "required": false },
+          { "label": "ご住所", "type": "text", "placeholder": null, "required": false },
+          { "label": "電話番号", "type": "tel", "placeholder": null, "required": false },
+          { "label": "FAX番号", "type": "text", "placeholder": null, "required": false },
+          {
+            "label": "連絡方法",
+            "type": "radio",
+            "options": ["メール", "FAX", "TEL", "その他"],
+            "required": false
+          }
+        ],
+        "submit_label": "確認画面へ"
+      },
+      {
+        "id": "estimate",
+        "heading": "無料お見積もり",
+        "body": "お見積もりフォームに必要事項を入力してください",
+        "subheading": "お客さまのご要望にお応えできるよう同業他者に負けない価格・品質で提供",
+        "form_fields": [
+          { "label": "会社名", "type": "text", "placeholder": null, "required": false },
+          { "label": "担当者名", "type": "text", "placeholder": null, "required": false },
+          { "label": "メール", "type": "email", "placeholder": null, "required": false },
+          { "label": "住所", "type": "text", "placeholder": null, "required": false },
+          { "label": "電話", "type": "tel", "placeholder": null, "required": false },
+          { "label": "FAX", "type": "text", "placeholder": null, "required": false },
+          { "label": "連絡方法", "type": "radio", "options": ["メール", "FAX", "TEL", "その他"], "required": false },
+          { "label": "品名", "type": "text", "placeholder": null, "required": false },
+          { "label": "仕上りサイズ", "type": "text", "placeholder": null, "required": false },
+          { "label": "部数", "type": "text", "placeholder": null, "required": false },
+          { "label": "ページ数", "type": "text", "placeholder": null, "required": false },
+          { "label": "刷色", "type": "text", "placeholder": null, "required": false },
+          { "label": "製本加工", "type": "text", "placeholder": null, "required": false },
+          { "label": "用紙", "type": "text", "placeholder": null, "required": false },
+          { "label": "入稿形式", "type": "text", "placeholder": null, "required": false },
+          { "label": "備考", "type": "textarea", "placeholder": null, "required": false }
+        ],
+        "submit_label": null
+      },
+      {
+        "id": "data_upload",
+        "heading": "データ入稿はこちらから",
+        "subheading": "WEB入稿",
+        "body": "大容量のデータ入稿なら、下記WEB入稿フォームより、1GBまで簡単にデータを送信していただけます。",
+        "notes": [
+          "下記のフォームよりお客様の情報を入力してください。",
+          "※1GB以上の場合は数回に分けてご入稿ください。",
+          "大容量のデータやお利用環境により、アップロード完了までに時間を要することがございます。",
+          "確認用のPDF・JPEG・スクリーンショットのいずれかを一緒に添付してください。",
+          "ファイルが複数ある場合は、なるべく1つのフォルダに入れて圧縮してください。",
+          "アップロードが完了すると画面が切り替わりますので、そのままお待ちください。"
+        ],
+        "form_fields": [
+          { "label": "ご依頼主・会社名", "type": "text", "placeholder": null, "required": true },
+          { "label": "ご担当者名", "type": "text", "placeholder": null, "required": false },
+          { "label": "E-mail", "type": "email", "placeholder": null, "required": true },
+          { "label": "郵便番号", "type": "text", "placeholder": null, "required": false },
+          { "label": "ご住所", "type": "text", "placeholder": null, "required": false },
+          { "label": "電話番号", "type": "tel", "placeholder": null, "required": false },
+          { "label": "FAX番号", "type": "text", "placeholder": null, "required": false },
+          { "label": "備考", "type": "textarea", "placeholder": null, "required": false },
+          { "label": "ファイル送信", "type": "file", "placeholder": "送信するファイルを選択してください（10個まで選択可能）", "required": false }
+        ],
+        "submit_label": "アップロードする"
+      }
+    ],
+    "footer": {
+      "copyright": "Copyright © 2018 hiranoinsatsu.co.jp All Rights Reserved.",
+      "address": "〒915-0054 福井県越前市小野谷町4-3-12",
+      "tel": "TEL：0778-23-7100",
+      "fax": "FAX：0778-23-7101",
+      "links": [
+        { "label": "商品一覧", "href": "product.html" },
+        { "label": "データ入稿", "href": "web_up.php" },
+        { "label": "無料お見積もり", "href": "estimate.php" },
+        { "label": "お問い合わせ", "href": "inquily.php" },
+        { "label": "会社概要", "href": "company.html" },
+        { "label": "Blog", "href": "https://hiranoinsatsu.co.jp/blog/" }
+      ],
+      "sns": []
+    },
+    "additional_pages": [
+      {
+        "path": "/company.html",
+        "title": "会社概要【株式会社ヒラノ印刷】",
+        "content": {
+          "company_name": "株式会社ヒラノ印刷",
+          "representative": "代表取締役　伊部 義徳",
+          "address": "〒915-0054 福井県越前市小野谷町4-3-12問屋団地",
+          "tel": "TEL：0778-23-7100",
+          "fax": "FAX：0778-23-7101",
+          "capital": "12,000,000円",
+          "established": "昭和9年（1934年）",
+          "banks": "福井銀行・福井信用金庫",
+          "business": "パンフレット・チラシ・記念誌・名簿・新聞・一般事務用印刷物・コンピュータ用帳票・シール印刷 等",
+          "history": [
+            { "year": "昭和9年", "event": "福井県越前市有明町にて開業" },
+            { "year": "昭和49年", "event": "有限会社ヒラノ印刷設立" },
+            { "year": "昭和59年", "event": "問屋町に工場移転" },
+            { "year": "平成30年", "event": "株式会社ヒラノ印刷設立" }
+          ]
+        }
+      },
+      {
+        "path": "/product.html",
+        "title": "【株式会社ヒラノ印刷】商品一覧",
+        "heading_h3": "商品一覧",
+        "heading_h4": "デザインからでも印刷からでも",
+        "intro": "カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+      },
+      {
+        "path": "/inquily.php",
+        "title": "お問合わせ【株式会社ヒラノ印刷】",
+        "header_tagline": "カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+      },
+      {
+        "path": "/estimate.php",
+        "title": "無料お見積もり【株式会社ヒラノ印刷】",
+        "header_tagline": "カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+      },
+      {
+        "path": "/web_up.php",
+        "title": "データ入稿【株式会社ヒラノ印刷】",
+        "header_tagline": "カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+      }
+    ]
+  },
+  "design_critique": {
+    "overall_score": 3,
+    "issues": [
+      {
+        "area": "ビジュアル階層",
+        "problem": "h1相当のキャッチコピーが存在するが、視覚的に主役として機能していない。ヒーローセクションに画像・動画・グラフィック要素がなく、訪問者を引き付けるビジュアルインパクトがゼロ。テキストが羅列されるだけで視線誘導が設計されていない。",
+        "severity": "high"
+      },
+      {
+        "area": "CTA（コール・トゥ・アクション）",
+        "problem": "トップページに明確なCTAボタンが存在しない。ナビゲーションリンクがCTAを兼ねているが、視覚的に区別されていない。「無料お見積もり」や「お問い合わせ」への誘導が弱く、ユーザーが次にとるべき行動が不明瞭。",
+        "severity": "high"
+      },
+      {
+        "area": "ブランドの一貫性",
+        "problem": "カラーパレット・フォントの系統・余白のルールが統一されていない。各セクションが単調なレイアウトの繰り返しで、印刷会社としての「紙・デザイン・色」への専門性がビジュアルに表れていない。サイト全体を通じてブランドカラーが不明確。",
+        "severity": "high"
+      },
+      {
+        "area": "情報密度・スキャナビリティ",
+        "problem": "「強み」セクションの説明文が長文テキストの塊で構成されており、ユーザーが流し読みしにくい。「こんなお困り事はありませんか？」セクションの活用が不十分で、問題提起から解決策への導線が弱い。",
+        "severity": "medium"
+      },
+      {
+        "area": "モバイルUX",
+        "problem": "viewportメタタグの設定が確認できず、モバイル対応が不明確。ナビゲーションがモバイル上でハンバーガーメニュー等に最適化されているかが不明。レイアウトがマルチカラム対応しているかも不明。",
+        "severity": "high"
+      },
+      {
+        "area": "コンテンツの鮮度",
+        "problem": "What's NEWセクションの最新更新が2022年（その前は2018年）であり、サイトが長期間放置されている印象を与える。コンテンツの鮮度がブランド信頼性を損なっている。",
+        "severity": "medium"
+      }
+    ],
+    "strengths": [
+      "会社の強みが4項目に整理されており、テキストコンテンツとして説得力がある",
+      "「こんなお困り事はありませんか？」という問題提起型の訴求アプローチは方向性として正しい",
+      "問い合わせ・見積もり・データ入稿の3つの主要アクションがナビゲーションに配置されている"
+    ]
+  },
+  "accessibility": {
+    "estimated_wcag_level": "A以下（推定）",
+    "violations": [
+      {
+        "criterion": "1.4.3 Contrast（最低限のコントラスト）",
+        "detail": "配色情報が不明なため確認不能だが、デザインの簡素さからコントラスト比が基準値（4.5:1）を満たしていない可能性がある"
+      },
+      {
+        "criterion": "1.1.1 Non-text Content（代替テキスト）",
+        "detail": "商品紹介ページに画像が存在するが、alt属性の設定状況が不明。印刷物サンプル画像等にalt未設定の可能性がある"
+      },
+      {
+        "criterion": "2.4.6 Headings and Labels",
+        "detail": "見出し構造がh3から始まっており（h1はスローガン相当、h2が存在しない可能性）、見出し階層が正しく設計されていない"
+      },
+      {
+        "criterion": "1.3.1 Info and Relationships",
+        "detail": "フォームフィールドのラベル紐付け（label要素のfor属性）が正しく実装されているか不明"
+      }
+    ],
+    "warnings": [
+      "フォームの必須フィールド（※マーク）がスクリーンリーダーに正しく伝わるかどうか不明（aria-required属性の有無が確認できない）",
+      "キーボードナビゲーション（Tab順序・フォーカスインジケーター）の実装状況が不明"
+    ]
+  },
+  "technical": {
+    "title": "【株式会社ヒラノ印刷】カタログ・パンフレットなど、企画・デザイン・印刷製本なら",
+    "meta_description": null,
+    "og_title": null,
+    "og_description": null,
+    "og_image": null,
+    "h1": "「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+    "heading_structure": [
+      "H1: 「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+      "H3: ヒラノ印刷の強み",
+      "H3: こんなお困り事はありませんか？",
+      "H3: What's NEW",
+      "H3: 商品一覧（product.htmlページ）",
+      "H4: デザインからでも印刷からでも（product.htmlページ）"
+    ],
+    "mobile_ready": false,
+    "css_framework": "不明（独自CSS推定。class名の確認不可）",
+    "pages_analyzed": [
+      "https://hiranoinsatsu.co.jp/ （トップページ）",
+      "https://hiranoinsatsu.co.jp/company.html （会社概要）",
+      "https://hiranoinsatsu.co.jp/product.html （商品一覧）",
+      "https://hiranoinsatsu.co.jp/inquily.php （お問い合わせ）",
+      "https://hiranoinsatsu.co.jp/estimate.php （無料お見積もり）",
+      "https://hiranoinsatsu.co.jp/web_up.php （データ入稿）"
+    ]
+  },
+  "improvement_priorities": [
+    {
+      "rank": 1,
+      "area": "ヒーローセクション",
+      "action": "印刷物の高品質なビジュアルをフルワイドで配置し、h1キャッチコピーを大きなタイポグラフィで重ねる。「無料お見積もり」と「お問い合わせ」の2つのCTAボタンを視覚的に目立つ形で追加する",
+      "impact": "high"
+    },
+    {
+      "rank": 2,
+      "area": "強みセクションのレイアウト",
+      "action": "4つの強みをカード型グリッドレイアウト（2x2または4列）に再構成し、各項目にアイコンを付与。長文の説明文をスキャンしやすくするため、先頭の要約一文を視覚的に強調する",
+      "impact": "high"
+    },
+    {
+      "rank": 3,
+      "area": "カラーシステムとブランドビジュアル",
+      "action": "印刷会社らしさを表現するブランドカラーを定義し、セクション背景・見出し・アクセントカラーとして一貫適用する",
+      "impact": "high"
+    },
+    {
+      "rank": 4,
+      "area": "ナビゲーションとモバイル対応",
+      "action": "モバイルファーストのレスポンシブレイアウトを設計。スマートフォンではハンバーガーメニューに切り替え、ナビゲーション項目のタップターゲットを最低48px確保する",
+      "impact": "high"
+    },
+    {
+      "rank": 5,
+      "area": "アクセシビリティ基盤",
+      "action": "見出し階層をh1→h2→h3に正規化。フォームフィールドにfor/id紐付けを実装。すべての画像にalt属性を設定。フォーカスインジケーターをCSSで明示的に定義する",
+      "impact": "medium"
+    }
+  ]
+}

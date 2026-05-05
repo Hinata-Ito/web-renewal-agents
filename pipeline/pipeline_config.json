@@ -1,0 +1,118 @@
+{
+  "pipeline_name": "web-renewal-agents",
+  "version": "3.1",
+  "description": "6エージェント構成 Webサイトリニューアルパイプライン（デザインのみ変更・既存コンテンツ流用・IA設計追加）",
+  "agents_dir": ".claude/agents",
+  "outputs_dir": "outputs",
+  "stages": [
+    {
+      "id": "01_analysis",
+      "agent": "site-researcher",
+      "name": "現状分析・コンテンツ抽出",
+      "skills": [
+        "design:design-critique",
+        "design:accessibility-review"
+      ],
+      "tools": [
+        "WebFetch",
+        "WebSearch",
+        "Bash",
+        "Read",
+        "Write"
+      ],
+      "input_files": [],
+      "output_file": "01_analysis.json"
+    },
+    {
+      "id": "01b_ia",
+      "agent": "ia-director",
+      "name": "情報整理・骨格設計",
+      "skills": [],
+      "tools": [
+        "Read",
+        "Write"
+      ],
+      "input_files": [
+        "01_analysis.json"
+      ],
+      "output_file": "01b_ia.json"
+    },
+    {
+      "id": "02b_inspiration",
+      "agent": "design-inspiration",
+      "name": "デザインインスピレーション",
+      "skills": [],
+      "tools": [
+        "WebFetch",
+        "WebSearch",
+        "Read",
+        "Write"
+      ],
+      "input_files": [
+        "01_analysis.json",
+        "01b_ia.json"
+      ],
+      "output_file": "02b_inspiration.json",
+      "requires_brief": true
+    },
+    {
+      "id": "03_design",
+      "agent": "design-director",
+      "name": "デザインシステム定義",
+      "skills": [
+        "design:design-system",
+        "design:design-handoff"
+      ],
+      "tools": [
+        "Read",
+        "Write",
+        "Bash"
+      ],
+      "input_files": [
+        "01_analysis.json",
+        "01b_ia.json",
+        "02b_inspiration.json"
+      ],
+      "output_file": "03_design_spec.json"
+    },
+    {
+      "id": "05_build",
+      "agent": "html-engineer",
+      "name": "HTML実装",
+      "skills": [],
+      "tools": [
+        "Read",
+        "Write",
+        "Bash"
+      ],
+      "input_files": [
+        "01_analysis.json",
+        "01b_ia.json",
+        "03_design_spec.json"
+      ],
+      "output_file": "05_site/index.html"
+    },
+    {
+      "id": "06_review",
+      "agent": "qa-reviewer",
+      "name": "品質レビュー",
+      "skills": [
+        "design:accessibility-review",
+        "design:design-critique"
+      ],
+      "tools": [
+        "Read",
+        "Write",
+        "Bash"
+      ],
+      "input_files": [
+        "01_analysis.json",
+        "01b_ia.json",
+        "02b_inspiration.json",
+        "03_design_spec.json",
+        "05_site/index.html"
+      ],
+      "output_file": "06_review.json"
+    }
+  ]
+}

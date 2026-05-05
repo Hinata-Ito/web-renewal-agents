@@ -1,0 +1,60 @@
+{
+  "_comment": "このファイルをコピーして design_brief.json として編集し、pipeline_runner.py init --brief で渡してください。",
+
+  "brand_personality": [
+    "誠実",
+    "先進的",
+    "親しみやすい"
+  ],
+
+  "visual_concept": "",
+  "_visual_concept_hint": "空欄の場合は design-inspiration エージェントが自動生成します。例：「精密機器の断面図のような、構造が透けて見えるデザイン」",
+
+  "references": [
+    {
+      "url": "https://stripe.com",
+      "reason": "情報密度の高さとタイポグラフィの美しさ"
+    },
+    {
+      "url": "https://linear.app",
+      "reason": "ダークテーマと洗練されたアニメーション"
+    },
+    {
+      "url": "https://vercel.com",
+      "reason": "ミニマルで余白の使い方"
+    }
+  ],
+
+  "existing_brand": {
+    "primary_color": "",
+    "_primary_color_hint": "既存ブランドカラーがあれば HEX で記入（例: #1A2E4A）。なければ空欄",
+    "accent_color":  "",
+    "logo_description": "",
+    "_logo_description_hint": "例：「青い六角形の中に白い稲妻マーク」"
+  },
+
+  "industry": "",
+  "_industry_hint": "例：「ITコンサルティング」「製造業向けSaaS」「地域密着型リフォーム会社」",
+
+  "target_persona": {
+    "age_range":  "",
+    "role":       "",
+    "pain_points": [],
+    "_example": {
+      "age_range":   "35〜50歳",
+      "role":        "製造業の情報システム部門長",
+      "pain_points": ["導入コストへの不安", "IT部門の人手不足", "既存システムとの連携"]
+    }
+  },
+
+  "avoid": [
+    "青＋白のコーポレートデザイン（デフォルトTailwindブルー）",
+    "アイコン丸囲み3カードの繰り返し",
+    "「信頼」「実績」「品質」という曖昧なコピー",
+    "全セクション同幅・同余白の積み上げレイアウト",
+    "無個性なグラデーション背景（blue-600 to indigo-600）"
+  ],
+
+  "must_include": [],
+  "_must_include_hint": "必ず含めたい要素があれば記入。例：「動画背景のヒーロー」「地図埋め込み」「料金表」"
+}

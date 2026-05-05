@@ -1,0 +1,422 @@
+{
+  "stage": "01b_ia",
+  "timestamp": "2026-05-05T10:00:00+09:00",
+  "page_purpose": "地域の中小企業・団体の担当者が「高品質・格安」の印刷を安心して発注できるよう、強みと商品ラインナップを伝えて見積もり・問い合わせへの行動を促す。",
+  "primary_message": "「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+  "primary_cta": "無料お見積もり",
+  "navigation": {
+    "primary_items": [
+      "商品一覧",
+      "ヒラノ印刷の強み",
+      "会社概要",
+      "データ入稿",
+      "お問い合わせ"
+    ],
+    "cta_in_nav": "無料お見積もり",
+    "footer_only_items": [
+      "Blog"
+    ]
+  },
+  "page_structure": [
+    {
+      "section_id": "hero",
+      "page": "index",
+      "order": 1,
+      "importance": "critical",
+      "role": "ファーストビューで「高品質・格安の印刷会社」であることを即座に伝え、見積もり行動を引き起こす",
+      "content_ref": "content.hero",
+      "content_elements": [
+        "heading: 「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+        "cta_primary: 無料お見積もり（estimate.php へ）",
+        "cta_secondary: お問い合わせ（inquily.php へ）"
+      ],
+      "skeleton": "全画面ヒーロー。印刷物のビジュアル（写真またはグラフィック）を背景またはサイドに配置。h1 は大きなタイポグラフィで左揃えまたは中央揃え。CTAボタンを2つ横並びで配置（プライマリ：無料お見積もり、セカンダリ：お問い合わせ）。",
+      "display_priority": "h1 → プライマリCTA → セカンダリCTA",
+      "avoid_notes": "背景を単色またはグラデーションだけにしない。ビジュアル要素を必ず含める。CTAを省略しない。"
+    },
+    {
+      "section_id": "trouble",
+      "page": "index",
+      "order": 2,
+      "importance": "important",
+      "role": "訪問者が抱える具体的な課題を列挙し、共感を生みながらヒラノ印刷の解決力への期待を高める",
+      "content_ref": "content.sections[id=trouble]",
+      "content_elements": [
+        "heading: こんなお困り事はありませんか？",
+        "item: WordやExcelのデータを印刷・製本したい",
+        "item: 印刷データとして問題ないのか不安…",
+        "item: 背表紙や塗り足しが作成できない",
+        "item: 表紙だけカラーで印刷したいのですが"
+      ],
+      "skeleton": "セクション幅を狭めてコンテンツを中央集中させる。4項目をチェックリスト形式または吹き出し形式で表示（カード型3つの繰り返しではなく、縦スタックまたは左右非対称の2列レイアウト）。見出しは大きく中央配置。各項目は疑問文のまま。",
+      "display_priority": "heading → 4つの困りごと（視覚的に強調）",
+      "avoid_notes": "アイコン丸囲み4カードの単調な繰り返しを避ける。吹き出しや手書き風線など印刷らしい装飾的差別化を検討する余地あり（デザイン定義フェーズへ）。"
+    },
+    {
+      "section_id": "strengths",
+      "page": "index",
+      "order": 3,
+      "importance": "critical",
+      "role": "課題提起のすぐ後に「ヒラノ印刷ならこう解決できる」という強みを提示し、信頼と安心を形成する",
+      "content_ref": "content.sections[id=strengths]",
+      "content_elements": [
+        "heading: ヒラノ印刷の強み",
+        "item: 融通の利くきめ細かい対応（本文全文）",
+        "item: デザイン・編集からでも（本文全文）",
+        "item: 「データ修正」（本文全文）",
+        "item: 「完全データ」（本文全文）"
+      ],
+      "skeleton": "4つの強みをアシンメトリーな2列レイアウトで表示。各強みは見出し＋本文の構成。セクションは背景色を変えてヒーローや前後セクションと差別化する。各強みの先頭1〜2文を視覚的に大きく・太く表示し、残りの本文は小さめに続ける（スキャナビリティ向上）。同幅・同余白の積み上げにならないよう、強みごとにレイアウト方向（左右の配置）を交互に変えることを検討（デザインフェーズへ委ねる）。",
+      "display_priority": "heading → 各強みのタイトル → 各強みの本文（先頭文強調）",
+      "avoid_notes": "同幅・同余白の均一カード4枚並びを避ける。アイコン丸囲みパターンを使わない。"
+    },
+    {
+      "section_id": "product_pickup",
+      "page": "index",
+      "order": 4,
+      "importance": "important",
+      "role": "扱う商品の多様性を示し、具体的な印刷需要との接点を作る。詳細は商品一覧ページへ誘導する",
+      "content_ref": "content.sections[id=product]",
+      "content_elements": [
+        "heading: 商品一覧",
+        "subheading: デザインからでも印刷からでも",
+        "intro: カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。",
+        "item: チラシ・フライヤー印刷（説明文）",
+        "item: ポスター印刷（説明文）",
+        "item: カタログ・パンフレット・フリーペーパー・冊子印刷（説明文）",
+        "item: リーフレット印刷（説明文）",
+        "item: 帳票類印刷（説明文）",
+        "item: 封筒印刷（説明文）",
+        "item: 名刺印刷（説明文）"
+      ],
+      "skeleton": "heading＋subheading＋intro を上部に配置。7商品をグリッドで表示するが、均一な3カード繰り返しを避けるため「主要3商品を大きく＋残り4商品を小さく」のサイズ差グリッドを採用。各商品は商品名＋説明文の構成（説明文は2〜3行で切り詰め）。フッター部に「商品一覧をすべて見る」リンクは不要（このページ自体がサマリーとして機能）。",
+      "display_priority": "heading → subheading → intro → 主要商品（大） → 他商品（小）",
+      "avoid_notes": "7商品を同サイズカードで横3列×縦2段＋1枚にしない。商品の重要度に応じてカードサイズを変える。"
+    },
+    {
+      "section_id": "cta_mid",
+      "page": "index",
+      "order": 5,
+      "importance": "important",
+      "role": "強みと商品を見た中間地点で、見積もり・問い合わせへの行動を再度促す",
+      "content_ref": "content.hero.cta_primary",
+      "content_elements": [
+        "cta: 無料お見積もり",
+        "cta_sub: お問い合わせ"
+      ],
+      "skeleton": "バナー帯。背景色をアクセントカラーにして視覚的に区切りを作る。「無料お見積もり」ボタンと「お問い合わせ」ボタンを横並び配置。セクション幅はフルワイドでもコンテナ内でも可（デザインフェーズへ）。",
+      "display_priority": "プライマリCTA → セカンダリCTA",
+      "avoid_notes": "単なる「お問い合わせはこちら」テキストリンクに留めない。ボタン形式で明示すること。"
+    },
+    {
+      "section_id": "news",
+      "page": "index",
+      "order": 6,
+      "importance": "supplementary",
+      "role": "更新情報の掲載によりサイトの生存感を示す（更新頻度が低いため下位に配置）",
+      "content_ref": "content.sections[id=news]",
+      "content_elements": [
+        "heading: What's NEW",
+        "item: 2022-08-31 9月15日よりマクアケサイトにてオリジナルメモ帳「なんメモ」を先行発売",
+        "item: 2018-10-03 データ入稿ページ更新",
+        "item: 2018-10-01 ホームページ開設"
+      ],
+      "skeleton": "コンパクトなリスト形式。日付＋タイトルの横並び行。セクション見出し（What's NEW）は控えめなサイズで。メインコンテンツと差別化するために背景を薄いグレーまたはオフホワイトにする。",
+      "display_priority": "heading → 各ニュース行（日付降順）",
+      "avoid_notes": "更新が少ないため目立たせすぎない。補足情報として配置する。"
+    },
+    {
+      "section_id": "contact_final",
+      "page": "index",
+      "order": 7,
+      "importance": "critical",
+      "role": "ページ末尾での最終的な行動喚起。フォームへの誘導ではなく、問い合わせ・見積もりページへのボタン誘導で簡潔に締める",
+      "content_ref": "content.sections[id=contact].heading + content.hero.cta_primary",
+      "content_elements": [
+        "heading: お問い合わせはこちらからどうぞ",
+        "body: 商品・サービスについてのご質問ご相談など、お問合わせは以下のフォームよりお気軽にご連絡ください。",
+        "cta: 無料お見積もり",
+        "cta_sub: お問い合わせ"
+      ],
+      "skeleton": "フルワイドCTAセクション。heading＋body テキストを中央に置き、CTAボタン2つを横並び配置。背景色はアクセントカラーまたはダークカラーで前後と差別化する。",
+      "display_priority": "heading → body → CTA群",
+      "avoid_notes": "ページ末尾にフォームそのものをインライン埋め込みしない（トップページはリンク誘導のみ）。"
+    }
+  ],
+  "subpage_structure": [
+    {
+      "page": "product",
+      "path": "/product.html",
+      "title": "【株式会社ヒラノ印刷】商品一覧",
+      "sections": [
+        {
+          "section_id": "page_header",
+          "order": 1,
+          "importance": "critical",
+          "role": "ページの目的を即座に伝える",
+          "content_elements": [
+            "heading_h3: 商品一覧",
+            "heading_h4: デザインからでも印刷からでも",
+            "intro: カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+          ],
+          "skeleton": "ページヘッダー帯。h1（商品一覧）＋サブタイトル＋イントロ文。"
+        },
+        {
+          "section_id": "product_list",
+          "order": 2,
+          "importance": "critical",
+          "role": "全商品の詳細を掲載する",
+          "content_elements": [
+            "item: チラシ・フライヤー印刷（説明文全文）",
+            "item: ポスター印刷（説明文全文）",
+            "item: カタログ・パンフレット・フリーペーパー・冊子印刷（説明文全文）",
+            "item: リーフレット印刷（説明文全文）",
+            "item: 帳票類印刷（説明文全文）",
+            "item: 封筒印刷（説明文全文）",
+            "item: 名刺印刷（説明文全文）"
+          ],
+          "skeleton": "商品ごとに見出し（h2）＋説明文の縦積みレイアウト。交互に左右に画像プレースホルダーを配置し単調さを避ける（デザインフェーズで判断）。"
+        },
+        {
+          "section_id": "cta",
+          "order": 3,
+          "importance": "important",
+          "role": "商品を見た後の行動喚起",
+          "content_elements": [
+            "cta: 無料お見積もり",
+            "cta_sub: お問い合わせ"
+          ],
+          "skeleton": "シンプルなCTAバナー帯。ボタン2つ横並び。"
+        }
+      ]
+    },
+    {
+      "page": "company",
+      "path": "/company.html",
+      "title": "会社概要【株式会社ヒラノ印刷】",
+      "sections": [
+        {
+          "section_id": "page_header",
+          "order": 1,
+          "importance": "critical",
+          "role": "ページタイトルの明示",
+          "content_elements": [
+            "heading: 会社概要"
+          ],
+          "skeleton": "シンプルなページヘッダー帯。"
+        },
+        {
+          "section_id": "company_info",
+          "order": 2,
+          "importance": "critical",
+          "role": "会社の基本情報を整理して信頼性を提示する",
+          "content_elements": [
+            "company_name: 株式会社ヒラノ印刷",
+            "representative: 代表取締役　伊部 義徳",
+            "address: 〒915-0054 福井県越前市小野谷町4-3-12問屋団地",
+            "tel: TEL：0778-23-7100",
+            "fax: FAX：0778-23-7101",
+            "capital: 12,000,000円",
+            "established: 昭和9年（1934年）",
+            "banks: 福井銀行・福井信用金庫",
+            "business: パンフレット・チラシ・記念誌・名簿・新聞・一般事務用印刷物・コンピュータ用帳票・シール印刷 等"
+          ],
+          "skeleton": "定義リスト（dl/dt/dd）または2列テーブル形式。項目名：値の対応で縦に並べる。創業年（昭和9年＝1934年）の歴史の長さを視覚的に強調する。"
+        },
+        {
+          "section_id": "history",
+          "order": 3,
+          "importance": "important",
+          "role": "創業からの歴史を示すことで信頼性・安定感を強化する",
+          "content_elements": [
+            "history: 昭和9年 福井県越前市有明町にて開業",
+            "history: 昭和49年 有限会社ヒラノ印刷設立",
+            "history: 昭和59年 問屋町に工場移転",
+            "history: 平成30年 株式会社ヒラノ印刷設立"
+          ],
+          "skeleton": "タイムライン形式（縦方向）。年代＋出来事の横並び行。線と点のビジュアル要素でタイムラインを表現。"
+        }
+      ]
+    },
+    {
+      "page": "contact",
+      "path": "/inquily.php",
+      "title": "お問合わせ【株式会社ヒラノ印刷】",
+      "sections": [
+        {
+          "section_id": "page_header",
+          "order": 1,
+          "importance": "critical",
+          "role": "ページ目的の明示と安心感",
+          "content_elements": [
+            "heading: お問い合わせはこちらからどうぞ",
+            "header_tagline: カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。",
+            "body: 商品・サービスについてのご質問ご相談など、お問合わせは以下のフォームよりお気軽にご連絡ください。",
+            "intro: お問い合わせフォームに必要事項を入力してください"
+          ],
+          "skeleton": "ページヘッダー帯。h1＋説明文＋フォームの説明。"
+        },
+        {
+          "section_id": "contact_form",
+          "order": 2,
+          "importance": "critical",
+          "role": "問い合わせ手段の提供",
+          "content_elements": [
+            "field: お問合わせ内容（textarea、必須）",
+            "field: ご依頼主・会社名（text、必須）",
+            "field: ご担当者名（text）",
+            "field: E-mail（email、必須）",
+            "field: 郵便番号（text）",
+            "field: ご住所（text）",
+            "field: 電話番号（tel）",
+            "field: FAX番号（text）",
+            "field: 連絡方法（radio: メール/FAX/TEL/その他）",
+            "submit: 確認画面へ"
+          ],
+          "skeleton": "フォームを中央カラム（最大幅600px程度）に配置。必須項目は先頭に、任意項目を後方に。連絡方法ラジオボタンは横並び。送信ボタンは目立つプライマリボタン。",
+          "display_priority": "必須フィールド（問い合わせ内容・会社名・メール）→ 任意フィールド → 送信ボタン"
+        }
+      ]
+    },
+    {
+      "page": "estimate",
+      "path": "/estimate.php",
+      "title": "無料お見積もり【株式会社ヒラノ印刷】",
+      "sections": [
+        {
+          "section_id": "page_header",
+          "order": 1,
+          "importance": "critical",
+          "role": "見積もりの敷居を下げるメッセージと訴求",
+          "content_elements": [
+            "heading: 無料お見積もり",
+            "subheading: お客さまのご要望にお応えできるよう同業他者に負けない価格・品質で提供",
+            "header_tagline: カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。",
+            "body: お見積もりフォームに必要事項を入力してください"
+          ],
+          "skeleton": "ページヘッダー帯。h1＋サブコピーで「無料」「同業他者に負けない価格・品質」を前面に。"
+        },
+        {
+          "section_id": "estimate_form",
+          "order": 2,
+          "importance": "critical",
+          "role": "見積もり情報の収集",
+          "content_elements": [
+            "field: 会社名（text）",
+            "field: 担当者名（text）",
+            "field: メール（email）",
+            "field: 住所（text）",
+            "field: 電話（tel）",
+            "field: FAX（text）",
+            "field: 連絡方法（radio: メール/FAX/TEL/その他）",
+            "field: 品名（text）",
+            "field: 仕上りサイズ（text）",
+            "field: 部数（text）",
+            "field: ページ数（text）",
+            "field: 刷色（text）",
+            "field: 製本加工（text）",
+            "field: 用紙（text）",
+            "field: 入稿形式（text）",
+            "field: 備考（textarea）"
+          ],
+          "skeleton": "フォームを2カラム構成で整理（依頼主情報とご注文情報を視覚的に分割）。依頼主情報グループ（会社名〜連絡方法）と印刷仕様グループ（品名〜備考）を見出し区分けする。送信ボタンは目立つプライマリボタン。",
+          "display_priority": "依頼主情報グループ → 印刷仕様グループ → 送信ボタン"
+        }
+      ]
+    },
+    {
+      "page": "data_upload",
+      "path": "/web_up.php",
+      "title": "データ入稿【株式会社ヒラノ印刷】",
+      "sections": [
+        {
+          "section_id": "page_header",
+          "order": 1,
+          "importance": "critical",
+          "role": "データ入稿の目的と手順説明",
+          "content_elements": [
+            "heading: データ入稿はこちらから",
+            "subheading: WEB入稿",
+            "body: 大容量のデータ入稿なら、下記WEB入稿フォームより、1GBまで簡単にデータを送信していただけます。",
+            "header_tagline: カタログ・パンフレットなど、企画・デザイン・印刷製本なら株式会社ヒラノ印刷におまかせください。"
+          ],
+          "skeleton": "ページヘッダー帯。h1＋サブコピー＋説明文。"
+        },
+        {
+          "section_id": "upload_notes",
+          "order": 2,
+          "importance": "important",
+          "role": "入稿前の注意事項を明示して操作ミスを防ぐ",
+          "content_elements": [
+            "note: 下記のフォームよりお客様の情報を入力してください。",
+            "note: ※1GB以上の場合は数回に分けてご入稿ください。",
+            "note: 大容量のデータやお利用環境により、アップロード完了までに時間を要することがございます。",
+            "note: 確認用のPDF・JPEG・スクリーンショットのいずれかを一緒に添付してください。",
+            "note: ファイルが複数ある場合は、なるべく1つのフォルダに入れて圧縮してください。",
+            "note: アップロードが完了すると画面が切り替わりますので、そのままお待ちください。"
+          ],
+          "skeleton": "番号付きリストまたは注意事項ボックス（背景色付き）。フォームの前に配置してユーザーが確認した上でフォームに進む流れを作る。",
+          "display_priority": "全6項目を省略なく表示"
+        },
+        {
+          "section_id": "upload_form",
+          "order": 3,
+          "importance": "critical",
+          "role": "ファイル送信手段の提供",
+          "content_elements": [
+            "field: ご依頼主・会社名（text、必須）",
+            "field: ご担当者名（text）",
+            "field: E-mail（email、必須）",
+            "field: 郵便番号（text）",
+            "field: ご住所（text）",
+            "field: 電話番号（tel）",
+            "field: FAX番号（text）",
+            "field: 備考（textarea）",
+            "field: ファイル送信（file、placeholder: 送信するファイルを選択してください（10個まで選択可能））",
+            "submit: アップロードする"
+          ],
+          "skeleton": "フォームを中央カラム（最大幅600px）に配置。ファイル選択エリアはドラッグ＆ドロップを想起させる大きなボックスで強調表示（デザインフェーズで判断）。送信ボタンは目立つプライマリボタン。"
+        }
+      ]
+    }
+  ],
+  "content_importance_ranking": {
+    "critical": [
+      "hero.heading: 「高品質・格安」の印刷なら、株式会社ヒラノ印刷にお任せください",
+      "sections[strengths]: ヒラノ印刷の強み（4項目全文）",
+      "sections[product]: 商品一覧（7商品全文）",
+      "sections[contact]: お問い合わせフォーム（全フィールド）",
+      "sections[estimate]: 無料お見積もりフォーム（全フィールド）",
+      "sections[data_upload]: データ入稿フォーム（全フィールド・全注意事項）",
+      "footer.tel: TEL：0778-23-7100",
+      "footer.address: 〒915-0054 福井県越前市小野谷町4-3-12",
+      "company.established: 昭和9年（1934年）（創業歴は信頼性の核心）"
+    ],
+    "important": [
+      "sections[trouble]: こんなお困り事はありませんか？（4項目）",
+      "company.representative: 代表取締役　伊部 義徳",
+      "company.capital: 12,000,000円",
+      "company.banks: 福井銀行・福井信用金庫",
+      "company.business: 事業内容",
+      "company.history: 沿革4項目",
+      "footer.fax: FAX：0778-23-7101"
+    ],
+    "supplementary": [
+      "sections[news]: What's NEW（3件、最新2022年）",
+      "footer.links: Blog"
+    ],
+    "buried_but_important": [
+      "「データ修正」サービス（強みの3番目）: 既存サイトでは長文の塊で読まれにくいが、競合差別化になる独自サービスの一つ。先頭一文を視覚的に強調すること。",
+      "「完全データ」チェックサービス（強みの4番目）: プロ目線での事前確認という付加価値が埋もれている。「再入稿不要・スムーズ納品」という結論部分を先出しする。",
+      "「融通の利く対応」（強みの1番目）: 小規模会社ならではの柔軟性は大手にない強みだが、文中に埋まっている。「お客様の印刷工場として」という表現を視覚的に引き出す。"
+    ]
+  },
+  "content_notes": [
+    "既存サイトで埋もれているが重要な情報: 「データ修正」「完全データ」という独自のデータ確認・修正サービスは、印刷初心者やOfficeデータユーザーにとって大きな安心材料だが、長文の中に埋もれてスキャンされにくい。各強みの先頭1〜2文を視覚的に大きく出すことで発見性を上げる。",
+    "既存サイトで埋もれているが重要な情報: 創業昭和9年（1934年）という90年超の歴史は信頼性の最大の根拠の一つだが、会社概要ページにしか記載がなく、トップページでは全く訴求されていない。ヒーロー下部またはaboutセクションで数字として提示する価値がある（ただし既存コンテンツの文言そのままを使うこと）。",
+    "過剰に強調されている割に重要度が低い情報: What's NEWセクションは最新2022年・その前は2018年と更新頻度が極めて低く、既存サイトでは上位に配置されているが、信頼性を損なうリスクがある。トップページ末尾の補足位置へ移動する。",
+    "セクションの順序変更の理由: 既存サイトは「強み → 困りごと → NEWS → 商品」の順だが、訪問者の意思決定フロー（注意 → 共感 → 理解 → 行動）に合わせて「ヒーロー（注意） → 困りごと（共感） → 強み（理解・解決） → 商品（具体化） → 中間CTA → NEWS（補足） → 最終CTA（行動）」へ再構成した。",
+    "CTAの欠如の解消: 既存トップページにCTAボタンが皆無という最大の問題を、ヒーロー・中間バナー・最終セクションの3箇所にCTAを配置することで解消する。CTAラベルは「無料お見積もり」（プライマリ）と「お問い合わせ」（セカンダリ）を原文のまま使用。"
+  ],
+  "html_engineer_notes": "1) CTAボタンはヒーロー・中間バナー（cta_mid）・最終セクション（contact_final）の計3箇所に配置すること（ラベルは原文のまま）。2) セクション間の余白は大きめに取り、各セクションの役割境界を明確にすること（同幅・同余白の積み上げを禁止）。3) strengthsセクションは4つを同サイズカード4連続にしない。アシンメトリーまたは交互レイアウトを採用すること。4) productセクションは7商品を同サイズ3列グリッドにしない。主要商品と補足商品でサイズ差をつけること。5) troubleセクションはアイコン丸囲みカード4枚並びを避けること。6) 見出し階層をh1→h2→h3に正規化すること（既存はh3スタートの不正な構造）。7) 会社概要ページの沿革はタイムライン形式で実装すること。8) 見積もりフォームは「依頼主情報」と「印刷仕様」の2グループに視覚的に分割すること。9) データ入稿フォームのファイル選択エリアは大きなドロップゾーン風ボックスで実装すること。10) フォームの必須フィールドにはaria-required属性を設定しWCAG 2.1 AA準拠を確保すること。"
+}
